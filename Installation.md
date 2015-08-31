@@ -5,4 +5,4 @@
 - open Chrome extensions page (`chrome://extensions/`)
 - enable "developer mode"
 - click "Load unpacked extension.." button
-- point to the main extension's folder
+- point to the main extension's folder ("MockieTalkie", one with `mainfest.json`)
