@@ -1,0 +1,8 @@
+- clone the repo
+- go to the options_page folder
+- `npm install`
+- `grunt build:dev`
+- open Chrome extensions page (`chrome://extensions/`)
+- enable "developer mode"
+- click "Load unpacked extension.." button
+- point to the main extension's folder
