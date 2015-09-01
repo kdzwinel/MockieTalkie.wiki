@@ -2,7 +2,7 @@
 Extension consist of three apps:
 - background and content scripts (with bunch of libraries) - vanilla JS - responsible for mocking and recording XHR requests
 - action button popup - vanilla JS + bootstrap - takes commands from the user (start mocking/recording or stop)
-- options page - angular 1.x + bootstrap - mock management, requires to be built with a grunt task 
+- options page - angular 1.x + bootstrap - mock management (CRUD), help and about page. This app requires to be built (see the next section).
 
 ## Installation
 
